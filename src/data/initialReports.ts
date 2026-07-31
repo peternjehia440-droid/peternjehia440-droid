@@ -1,0 +1,35 @@
+import { TeacherReport } from '../types';
+
+export const INITIAL_REPORTS: TeacherReport[] = [
+  {
+    id: 'rep-1',
+    teacherId: 'user-teacher-1',
+    teacherName: 'Jane Wanjiru',
+    reportType: 'Weekly Syllabus Coverage',
+    subject: 'Physics',
+    form: 'Form 3',
+    title: 'Week 4 Linear & Circular Motion Syllabus Progress',
+    summary: 'Successfully covered centripetal force calculations and bank road dynamics with Form 3 East and West. Learner engagement was very high during formula derivations.',
+    keyChallenges: 'Shortage of ticker-timers for practical experiments in Physics Lab B.',
+    actionPlan: 'Borrow 3 ticker-timers from the neighboring secondary school for Friday practical session.',
+    dateSubmitted: '2026-07-28',
+    timestamp: Date.now() - 86400000 * 2,
+    status: 'Reviewed & Approved',
+    adminFeedback: 'Excellent work Jane. The HOD has approved request for 5 new ticker-timers in Term 3 budget.',
+  },
+  {
+    id: 'rep-2',
+    teacherId: 'user-teacher-2',
+    teacherName: 'David Omondi',
+    reportType: 'Class Performance & Conduct',
+    subject: 'Mathematics',
+    form: 'Form 2',
+    title: 'Form 2 Mid-Term CAT Performance Analysis',
+    summary: 'Recorded a mean score of 68 text-emerald-600. 18 out of 25 students achieved Meeting or Exceeding Expectations in Quadratic Expressions.',
+    keyChallenges: '5 learners in Form 2 North need remedial tutoring on algebraic expansion.',
+    actionPlan: 'Host morning peer tutoring sessions twice a week before main assembly.',
+    dateSubmitted: '2026-07-29',
+    timestamp: Date.now() - 86400000 * 1,
+    status: 'Pending Review',
+  },
+];

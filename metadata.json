@@ -1,0 +1,6 @@
+{
+  "name": "CBC Lesson Planner & Teaching Workspace",
+  "description": "AI-powered CBC lesson planner, teaching resource generator, document library, and teaching assistant for Kenyan educators.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
